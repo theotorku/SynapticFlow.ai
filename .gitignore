@@ -1,0 +1,39 @@
+# Node.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Python
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/.venv/
+backend/venv/
+backend/ENV/
+backend/env/
+backend/.env
+backend/.pytest_cache/
+backend/tests/__pycache__/
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.bak
+*.tmp
+*.log
+
+# Project specific
+Readme.pdf
+readme_content.txt
+database/schema.sql.bak # if any
